@@ -1,0 +1,11 @@
+gate_id,terminal,gate_number,status,current_flight_id,capacity,has_jetbridge,notes
+GT-A1,Terminal A,1,FREE,,200,True,
+GT-A2,Terminal A,2,FREE,,200,True,
+GT-A3,Terminal A,3,FREE,,200,True,
+GT-A4,Terminal A,4,FREE,,200,False,
+GT-A5,Terminal A,5,FREE,,200,False,
+GT-B1,Terminal B,1,FREE,,200,True,
+GT-B2,Terminal B,2,FREE,,200,True,
+GT-B3,Terminal B,3,FREE,,200,True,
+GT-B4,Terminal B,4,FREE,,200,False,
+GT-B5,Terminal B,5,FREE,,200,False,

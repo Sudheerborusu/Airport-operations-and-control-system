@@ -1,0 +1,4 @@
+runway_id,name,length_m,surface,status,current_flight_id,last_used_time
+RW-01,Runway 01/19,3800,Asphalt,FREE,,
+RW-02,Runway 09/27,3200,Concrete,FREE,,
+RW-03,Runway 14/32,2800,Asphalt,FREE,,

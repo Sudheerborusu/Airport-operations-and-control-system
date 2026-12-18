@@ -1,0 +1,6 @@
+aircraft_id,registration,aircraft_type,airline,capacity,fuel_capacity_liters,current_fuel_liters,status,location,last_maintenance,total_flight_hours,notes
+AC001,VT-SKA,Boeing 737-800,SkyAir,162,26000.0,26000.0,AVAILABLE,GT-A1,2026-07-28,4820.0,
+AC002,VT-SKB,Airbus A320,SkyAir,180,23600.0,6793.0,AVAILABLE,GT-A2,2026-07-15,6110.0,Low fuel
+AC003,VT-INA,Boeing 787 Dreamliner,IndiaNet,296,126920.0,95000.0,AVAILABLE,GT-B1,2026-08-01,2340.0,
+AC004,VT-INB,Airbus A380,IndiaNet,555,320000.0,280000.0,IN_FLIGHT,IN_FLIGHT,2026-07-20,8990.0,
+AC005,VT-JTA,ATR 72-600,JetTrail,70,6370.0,6370.0,MAINTENANCE,HANGAR,2026-08-05,1205.0,Routine inspection
